@@ -1,0 +1,13 @@
+# .gitignore
+
+# Node modules
+node_modules/
+
+# Env files
+
+frontend/.env
+
+# Logs
+*.log
+.env
+backend/.env
